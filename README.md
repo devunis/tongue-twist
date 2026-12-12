@@ -40,6 +40,10 @@ cd tongue-twist
 
 ### 2. 패키지 설치 (Install Dependencies)
 
+녹음 기능에는 FFmpeg가 필요합니다. 설치 후 `ffmpeg -version`으로 확인하세요.
+
+Install FFmpeg for the recorder and verify it with `ffmpeg -version` before running the app.
+
 ```bash
 pip install -r requirements.txt
 ```
